@@ -1,0 +1,5 @@
+cffi==2.0.0
+cryptography==46.0.3
+fpdf==1.7.2
+pycparser==2.23
+tk==0.1.0
